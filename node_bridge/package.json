@@ -1,0 +1,6 @@
+{
+  "name": "naukri-vid-bridge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Node.js bridge for Naukri BotGuard vid token generation"
+}
